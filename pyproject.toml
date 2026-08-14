@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rooom-voice"
+version = "0.1.0"
+description = "Local voice-AI control core with WAV inspection, segmentation, explicit voice-consent records, and safe engine adapters."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "ROOOMTECH"}]
+dependencies = []
+
+[tool.setuptools]
+packages = ["rooom_voice"]
