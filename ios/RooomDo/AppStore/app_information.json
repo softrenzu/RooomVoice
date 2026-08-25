@@ -1,0 +1,15 @@
+{
+  "platform": "iOS",
+  "name": "RooomDo",
+  "primary_language": "Japanese",
+  "bundle_id": "com.rooomtech.rooomdo",
+  "sku": "ROOOMDO_IOS_2026",
+  "user_access": "Full Access",
+  "primary_category": "Productivity",
+  "secondary_category": "Utilities",
+  "copyright": "2026 ROOOMTECH K.K.",
+  "price": "Free",
+  "age_rating": "4+",
+  "version": "1.0.0",
+  "build": "1"
+}

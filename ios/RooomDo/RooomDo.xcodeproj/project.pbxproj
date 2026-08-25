@@ -1,0 +1,182 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* AppDelegate.swift */; };
+		A00000000000000000000002 /* RooomDoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* RooomDoApp.swift */; };
+		A00000000000000000000003 /* TaskItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* TaskItem.swift */; };
+		A00000000000000000000004 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* NotificationService.swift */; };
+		A00000000000000000000005 /* SpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* SpeechRecognizer.swift */; };
+		A00000000000000000000006 /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* SubscriptionManager.swift */; };
+		A00000000000000000000007 /* TaskParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* TaskParser.swift */; };
+		A00000000000000000000008 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* TaskStore.swift */; };
+		A00000000000000000000009 /* TaskRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* TaskRowView.swift */; };
+		A0000000000000000000000A /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* PaywallView.swift */; };
+		A0000000000000000000000B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* SettingsView.swift */; };
+		A0000000000000000000000C /* TaskEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* TaskEditorView.swift */; };
+		A0000000000000000000000D /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* TaskListView.swift */; };
+		A0000000000000000000000E /* VoiceCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* VoiceCaptureView.swift */; };
+		A0000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* Assets.xcassets */; };
+		A00000000000000000000010 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000010 /* PrivacyInfo.xcprivacy */; };
+		A00000000000000000000011 /* TaskParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* TaskParserTests.swift */; };
+		A00000000000000000000012 /* TaskRepeatRuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* TaskRepeatRuleTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		120000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E00000000000000000000001;
+			remoteInfo = RooomDo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* RooomDoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RooomDoApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* TaskItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskItem.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* SpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizer.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* TaskParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskParser.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* TaskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* TaskRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRowView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* TaskEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskEditorView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000D /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* VoiceCaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCaptureView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000000000000000000010 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B00000000000000000000011 /* TaskParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskParserTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000012 /* TaskRepeatRuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskRepeatRuleTests.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B00000000000000000000014 /* RooomDo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = RooomDo.entitlements; sourceTree = "<group>"; };
+		B00000000000000000000015 /* RooomDo.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = RooomDo.storekit; sourceTree = "<group>"; };
+		B00000000000000000000100 /* RooomDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RooomDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000101 /* RooomDoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RooomDoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000004 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				C00000000000000000000002 /* RooomDo */,
+				C0000000000000000000000A /* RooomDoTests */,
+				C0000000000000000000000B /* Configuration */,
+				C0000000000000000000000C /* StoreKit */,
+				C0000000000000000000000D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C00000000000000000000002 /* RooomDo */ = {isa = PBXGroup; children = (C00000000000000000000003 /* App */, C00000000000000000000004 /* Models */, C00000000000000000000005 /* Services */, C00000000000000000000006 /* Stores */, C00000000000000000000007 /* Views */, C00000000000000000000009 /* Resources */); path = RooomDo; sourceTree = "<group>"; };
+		C00000000000000000000003 /* App */ = {isa = PBXGroup; children = (B00000000000000000000001 /* AppDelegate.swift */, B00000000000000000000002 /* RooomDoApp.swift */); path = App; sourceTree = "<group>"; };
+		C00000000000000000000004 /* Models */ = {isa = PBXGroup; children = (B00000000000000000000003 /* TaskItem.swift */); path = Models; sourceTree = "<group>"; };
+		C00000000000000000000005 /* Services */ = {isa = PBXGroup; children = (B00000000000000000000004 /* NotificationService.swift */, B00000000000000000000005 /* SpeechRecognizer.swift */, B00000000000000000000006 /* SubscriptionManager.swift */, B00000000000000000000007 /* TaskParser.swift */); path = Services; sourceTree = "<group>"; };
+		C00000000000000000000006 /* Stores */ = {isa = PBXGroup; children = (B00000000000000000000008 /* TaskStore.swift */); path = Stores; sourceTree = "<group>"; };
+		C00000000000000000000007 /* Views */ = {isa = PBXGroup; children = (C00000000000000000000008 /* Components */, B0000000000000000000000A /* PaywallView.swift */, B0000000000000000000000B /* SettingsView.swift */, B0000000000000000000000C /* TaskEditorView.swift */, B0000000000000000000000D /* TaskListView.swift */, B0000000000000000000000E /* VoiceCaptureView.swift */); path = Views; sourceTree = "<group>"; };
+		C00000000000000000000008 /* Components */ = {isa = PBXGroup; children = (B00000000000000000000009 /* TaskRowView.swift */); path = Components; sourceTree = "<group>"; };
+		C00000000000000000000009 /* Resources */ = {isa = PBXGroup; children = (B0000000000000000000000F /* Assets.xcassets */, B00000000000000000000010 /* PrivacyInfo.xcprivacy */); path = Resources; sourceTree = "<group>"; };
+		C0000000000000000000000A /* RooomDoTests */ = {isa = PBXGroup; children = (B00000000000000000000011 /* TaskParserTests.swift */, B00000000000000000000012 /* TaskRepeatRuleTests.swift */); path = RooomDoTests; sourceTree = "<group>"; };
+		C0000000000000000000000B /* Configuration */ = {isa = PBXGroup; children = (B00000000000000000000013 /* Info.plist */, B00000000000000000000014 /* RooomDo.entitlements */); path = Configuration; sourceTree = "<group>"; };
+		C0000000000000000000000C /* StoreKit */ = {isa = PBXGroup; children = (B00000000000000000000015 /* RooomDo.storekit */); path = StoreKit; sourceTree = "<group>"; };
+		C0000000000000000000000D /* Products */ = {isa = PBXGroup; children = (B00000000000000000000100 /* RooomDo.app */, B00000000000000000000101 /* RooomDoTests.xctest */); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* RooomDo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 130000000000000000000002 /* Build configuration list for PBXNativeTarget "RooomDo" */;
+			buildPhases = (D00000000000000000000002 /* Sources */, D00000000000000000000001 /* Frameworks */, D00000000000000000000003 /* Resources */);
+			buildRules = ();
+			dependencies = ();
+			name = RooomDo;
+			productName = RooomDo;
+			productReference = B00000000000000000000100 /* RooomDo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E00000000000000000000002 /* RooomDoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 130000000000000000000003 /* Build configuration list for PBXNativeTarget "RooomDoTests" */;
+			buildPhases = (D00000000000000000000005 /* Sources */, D00000000000000000000004 /* Frameworks */, D00000000000000000000006 /* Resources */);
+			buildRules = ();
+			dependencies = (120000000000000000000002 /* PBXTargetDependency */);
+			name = RooomDoTests;
+			productName = RooomDoTests;
+			productReference = B00000000000000000000101 /* RooomDoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					E00000000000000000000001 = {
+						CreatedOnToolsVersion = 16.4;
+						SystemCapabilities = {
+							com.apple.iCloud = { enabled = 1; };
+						};
+					};
+					E00000000000000000000002 = { CreatedOnToolsVersion = 16.4; TestTargetID = E00000000000000000000001; };
+				};
+			};
+			buildConfigurationList = 130000000000000000000001 /* Build configuration list for PBXProject "RooomDo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (ja, en, Base);
+			mainGroup = C00000000000000000000001;
+			productRefGroup = C0000000000000000000000D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (E00000000000000000000001 /* RooomDo */, E00000000000000000000002 /* RooomDoTests */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D00000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A0000000000000000000000F /* Assets.xcassets in Resources */, A00000000000000000000010 /* PrivacyInfo.xcprivacy in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000006 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D00000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A00000000000000000000006, A00000000000000000000007, A00000000000000000000008, A00000000000000000000009, A0000000000000000000000A, A0000000000000000000000B, A0000000000000000000000C, A0000000000000000000000D, A0000000000000000000000E); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000011, A00000000000000000000012); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		120000000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = E00000000000000000000001 /* RooomDo */; targetProxy = 120000000000000000000001 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		110000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ANALYZER_NONNULL = YES; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		110000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ANALYZER_NONNULL = YES; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		110000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_ENTITLEMENTS = Configuration/RooomDo.entitlements; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Configuration/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = com.rooomtech.rooomdo; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
+		110000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_ENTITLEMENTS = Configuration/RooomDo.entitlements; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Configuration/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; MARKETING_VERSION = 1.0.0; PRODUCT_BUNDLE_IDENTIFIER = com.rooomtech.rooomdo; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = "iphoneos iphonesimulator"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+		110000000000000000000005 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.rooomtech.rooomdo.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RooomDo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RooomDo"; }; name = Debug; };
+		110000000000000000000006 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {BUNDLE_LOADER = "$(TEST_HOST)"; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.rooomtech.rooomdo.tests; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RooomDo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RooomDo"; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		130000000000000000000001 /* Build configuration list for PBXProject "RooomDo" */ = {isa = XCConfigurationList; buildConfigurations = (110000000000000000000001 /* Debug */, 110000000000000000000002 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		130000000000000000000002 /* Build configuration list for PBXNativeTarget "RooomDo" */ = {isa = XCConfigurationList; buildConfigurations = (110000000000000000000003 /* Debug */, 110000000000000000000004 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		130000000000000000000003 /* Build configuration list for PBXNativeTarget "RooomDoTests" */ = {isa = XCConfigurationList; buildConfigurations = (110000000000000000000005 /* Debug */, 110000000000000000000006 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = F00000000000000000000001 /* Project object */;
+}

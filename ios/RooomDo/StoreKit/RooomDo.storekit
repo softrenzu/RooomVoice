@@ -1,0 +1,75 @@
+{
+  "identifier" : "4F76E1D1-62FD-4C03-BA0F-000000000001",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "1234567890",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "ja_JP",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "JPN",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 1
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "83A460AF-7DB7-4D74-B5C0-000000000002",
+      "localizations" : [
+        {
+          "description" : "音声登録無制限、iCloud同期、繰り返しタスク",
+          "displayName" : "RooomDo Premium",
+          "locale" : "ja_JP"
+        }
+      ],
+      "name" : "RooomDo Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "500",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "C6BF7D68-C61A-4B74-9524-000000000003",
+          "introductoryOffer" : {
+            "internalID" : "B8A0A6B5-1D8B-4CEB-A042-000000000004",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "音声登録無制限・iCloud同期・繰り返しタスク",
+              "displayName" : "Premium 月額プラン",
+              "locale" : "ja_JP"
+            },
+            {
+              "description" : "Unlimited voice tasks, iCloud sync, and repeating tasks",
+              "displayName" : "Premium Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.rooomtech.rooomdo.premium.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "RooomDo Premium Monthly",
+          "subscriptionGroupID" : "83A460AF-7DB7-4D74-B5C0-000000000002"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

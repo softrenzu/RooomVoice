@@ -1,0 +1,10 @@
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dSYM.zip
+.DS_Store
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/

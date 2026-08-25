@@ -1,0 +1,18 @@
+{
+  "group_reference_name": "RooomDo Premium",
+  "group_display_name_ja": "RooomDo Premium",
+  "reference_name": "RooomDo Premium Monthly",
+  "product_id": "com.rooomtech.rooomdo.premium.monthly",
+  "duration": "1 Month",
+  "territory_base": "Japan",
+  "price_jpy": 500,
+  "family_sharing": true,
+  "introductory_offer": {
+    "type": "Free Trial",
+    "duration": "1 Week"
+  },
+  "localization_ja": {
+    "display_name": "Premium 月額プラン",
+    "description": "音声登録無制限、iCloud同期、繰り返しタスク"
+  }
+}

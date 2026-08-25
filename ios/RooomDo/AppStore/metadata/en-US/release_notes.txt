@@ -1,0 +1,1 @@
+Introducing RooomDo 1.0 with one-tap voice task capture, date extraction, reminders, and iCloud sync.

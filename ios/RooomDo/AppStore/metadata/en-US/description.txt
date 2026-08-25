@@ -1,0 +1,19 @@
+RooomDo is a simple task manager that turns spoken Japanese into organized to-dos.
+
+Say “Call the dentist tomorrow at 10” and RooomDo captures the task, date, time, and priority. Use three clear views—Today, All, and Completed—to stay focused without complex projects or menus.
+
+Features
+• One-tap Japanese voice input
+• Automatic date, time, and priority extraction
+• Local due-date notifications
+• Search, edit, complete, and delete
+
+RooomDo Premium includes unlimited voice tasks, iCloud sync across devices using the same Apple Account, and daily, weekly, or monthly repeating tasks.
+
+The free version includes manual task entry and five voice tasks per month. Premium includes a seven-day free trial and then renews for ¥500 per month unless canceled at least 24 hours before the trial or billing period ends.
+
+Terms of Use:
+https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+Privacy Policy:
+https://github.com/softrenzu/RooomVoice/blob/main/ios/RooomDo/PRIVACY.md
