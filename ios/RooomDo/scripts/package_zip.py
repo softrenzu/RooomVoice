@@ -48,7 +48,12 @@ def main() -> None:
         if archived_names != expected_names:
             raise RuntimeError("ZIP内のファイル名が圧縮前と一致しません")
 
-        for path, archived_name in zip(files, expected_names, strict=True):
+        source_by_name = {
+            (Path(ROOT.name) / path.relative_to(ROOT)).as_posix(): path
+            for path in files
+        }
+        for archived_name in expected_names:
+            path = source_by_name[archived_name]
             extracted = destination / archived_name
             if digest(path) != digest(extracted):
                 raise RuntimeError(f"ZIP展開後の内容が一致しません: {archived_name}")
