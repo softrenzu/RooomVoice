@@ -4,7 +4,6 @@ struct TaskParser {
     func parse(_ rawText: String, now: Date = Date(), calendar inputCalendar: Calendar = .current) -> ParsedTask {
         var calendar = inputCalendar
         calendar.locale = Locale(identifier: "ja_JP")
-        calendar.timeZone = .current
 
         let normalized = rawText
             .replacingOccurrences(of: "。", with: "")
